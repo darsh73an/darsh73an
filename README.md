@@ -2,7 +2,7 @@
 
 ### CSE Student @ SVCE (Bengaluru) | Software Development Engineer | DSA (C++)
 
-Building scalable systems and full-stack web applications while mastering DSA, Low-Level Design and System Design.
+Building scalable systems and full-stack web applications while mastering DSA, Low-Level Design.
 
 <a href="https://www.linkedin.com/in/darsh73an">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/>
