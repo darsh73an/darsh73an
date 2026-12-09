@@ -1,8 +1,8 @@
 # Hi there! 👋 I'm Darshan R
 
-###  CSE Student @ SVCE (Banglore) | Software Development Engineer | DSA (C++)
+### CSE Student @ SVCE (Bengaluru) | Software Development Engineer | DSA (C++)
 
-Building scalable systems and web applications while mastering DSA, LLD (System Design)
+Building scalable systems and full-stack web applications while mastering DSA, Low-Level Design and System Design.
 
 <a href="https://www.linkedin.com/in/darsh73an">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/>
@@ -19,37 +19,43 @@ Building scalable systems and web applications while mastering DSA, LLD (System 
 
 ---
 
-## Projects
+## 🚀 Projects
 
 ### 🧠 DevRank
 
-AI-powered role based developer evaluation and interview-readiness platform with multi-source developer profiling, skill-gap analysis, and personalized guidance.
+A role-based developer evaluation and interview-readiness platform featuring multi-source developer profiling, deterministic scoring, skill-gap analysis, and AI-assisted personalized guidance.
+
+**Tech Stack:** Next.js, TypeScript, Node.js, PostgreSQL, Redis, BullMQ, OpenAI API
 
 [Repository](https://github.com/darsh73an/devrank)
 
-### 🐞 Errsight
+### 🔍 ImpactLens
 
-A lightweight error tracking platform that captures, groups, and monitors application errors in real time — built with a focus on clean architecture, efficient ingestion pipelines, and actionable developer insights.
+An intelligent code change impact analyzer that compares GitHub revisions, traces dependency graphs, identifies affected symbols and API endpoints, and recommends regression tests with explainable, evidence-backed risk scoring.
 
-[Repository](https://github.com/darsh73an/errsight)
+**Tech Stack:** Next.js, TypeScript Compiler API, Express.js, PostgreSQL, Redis, BullMQ, Clerk, React Flow
+
+[Repository](https://github.com/darsh73an/ImpactLens)
 
 ---
 
 ## 💻 Tech Stack
 
 - **Languages:** TypeScript, JavaScript, C++, SQL
-- **Frontend:** React.js, Next.js, Tailwind CSS
-- **Backend:** Node.js, Express.js, RESTful APIs, GraphQL, BullMQ, JWT Authentication
+- **Frontend:** React.js, Next.js, Tailwind CSS, React Flow
+- **Backend:** Node.js, Express.js, REST APIs, GraphQL, BullMQ
 - **Databases & Caching:** PostgreSQL, MongoDB, Redis, Prisma, Mongoose
+- **Authentication:** Clerk, GitHub OAuth, JWT
 - **Tools & Platforms:** Git, GitHub Actions (CI/CD), Docker, Linux, Postman
-- **CS Fundamentals:** Data Structures & Algorithms (C++), OOP, DBMS, Operating Systems, Computer Networks
+- **Testing:** Vitest, Unit Testing, Integration Testing
+- **CS Fundamentals:** DSA (C++), OOP, DBMS, Operating Systems, Computer Networks, LLD
 
 ---
 
 ## 🔥 My Streak
 
 <div align="center">
-  
+
   ![GitHub Streak](https://streak-stats.demolab.com?user=darsh73an&theme=radical&hide_border=true)
-  
+
 </div>
