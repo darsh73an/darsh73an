@@ -6,12 +6,19 @@
 
 Bengaluru, India &nbsp;·&nbsp; Sri Venkateshwara College of Engineering
 
-[![Resume](https://img.shields.io/badge/R%C3%A9sum%C3%A9-Download-1F6FEB?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1ku8hko-INli2aSIQ2Ki9fJ-f1icMDzMB/view?usp=sharing)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/darsh73an)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Practice-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/Darshankok)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:darsh73an@gmail.com)
+</div>
 
-**Open to software engineering internships and 2027 graduate SDE roles in Bengaluru.**
+## Contact
+
+<div align="center">
+
+**Available for software engineering internships and 2027 graduate roles in Bengaluru.**
+
+For recruitment, technical discussions, or project opportunities, reach me directly at [darsh73an@gmail.com](mailto:darsh73an@gmail.com).
+
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:darsh73an@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/darsh73an)
+[![Resume](https://img.shields.io/badge/R%C3%A9sum%C3%A9-View_PDF-1F6FEB?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1ku8hko-INli2aSIQ2Ki9fJ-f1icMDzMB/view?usp=sharing)
 
 </div>
 
@@ -75,19 +82,5 @@ A static-analysis tool for tracing how changes between two public GitHub revisio
 <div align="center">
 
 [![GitHub contribution streak](https://streak-stats.demolab.com?user=darsh73an&theme=github-dark-blue&hide_border=true)](https://github.com/darsh73an)
-
-</div>
-
-## Contact
-
-<div align="center">
-
-**Available for software engineering internships and 2027 graduate roles in Bengaluru.**
-
-For recruitment, technical discussions, or project opportunities, reach me directly at [darsh73an@gmail.com](mailto:darsh73an@gmail.com).
-
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:darsh73an@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/darsh73an)
-[![Resume](https://img.shields.io/badge/R%C3%A9sum%C3%A9-View_PDF-1F6FEB?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1ku8hko-INli2aSIQ2Ki9fJ-f1icMDzMB/view?usp=sharing)
 
 </div>
