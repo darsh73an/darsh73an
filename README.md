@@ -1,61 +1,92 @@
-# Hi there! 👋 I'm Darshan R
+<div align="center">
 
-### CSE Student @ SVCE (Bengaluru) | Software Development Engineer | DSA (C++)
+# Darshan R
 
-Building scalable systems and full-stack web applications while mastering DSA, Low-Level Design.
+**Backend & Full-Stack Engineering · C++ · B.E. Computer Science, 2027**
 
-<a href="https://www.linkedin.com/in/darsh73an">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://leetcode.com/u/Darshankok">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=white"/>
-</a>
-<a href="mailto:darsh73an@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://drive.google.com/file/d/1ku8hko-INli2aSIQ2Ki9fJ-f1icMDzMB/view?usp=sharing">
-  <img src="https://img.shields.io/badge/Resume-555555?style=flat&logo=googledrive&logoColor=white"/>
-</a>
+Bengaluru, India &nbsp;·&nbsp; Sri Venkateshwara College of Engineering
+
+[![Resume](https://img.shields.io/badge/R%C3%A9sum%C3%A9-Download-1F6FEB?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1ku8hko-INli2aSIQ2Ki9fJ-f1icMDzMB/view?usp=sharing)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/darsh73an)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Practice-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/Darshankok)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:darsh73an@gmail.com)
+
+**Open to software engineering internships and 2027 graduate SDE roles in Bengaluru.**
+
+</div>
 
 ---
 
-## 🚀 Projects
+I’m a final-year CSE student building full-stack applications with an emphasis on backend architecture, reliable asynchronous processing, data modeling, and automated verification. My two flagship projects explore developer assessment and code-change impact analysis.
 
-### 🧠 DevRank
+## Featured engineering projects
 
-A role-based developer evaluation and interview-readiness platform featuring multi-source developer profiling, deterministic scoring, skill-gap analysis, and AI-assisted personalized guidance.
+### [DevRank](https://github.com/darsh73an/devrank) · Developer assessment platform
 
-**Tech Stack:** Next.js, TypeScript, Node.js, PostgreSQL, Redis, BullMQ, OpenAI API
+An evidence-based assessment system that brings developer profiles, code repositories, and coding-platform activity into role-specific scorecards.
 
-[Repository](https://github.com/darsh73an/devrank)
+- **Architecture:** TypeScript monorepo with a Next.js frontend, Express API, PostgreSQL persistence, Redis caching, and a separate BullMQ worker.
+- **Engineering:** Versioned deterministic scoring across four roles, nine supported platform links, consent-scoped evidence, and recoverable background jobs.
+- **Verification:** 809 passing tests in the documented R7 audit. A five-candidate fixture recorded **81.82% fewer outbound requests** with a warm cache; 100 concurrent same-account submissions produced one persisted run and one completed job.
 
-### 🔍 ImpactLens
+`Next.js` `TypeScript` `Express` `PostgreSQL` `Prisma` `Redis` `BullMQ` `Clerk` `OpenAI API`
 
-An intelligent code change impact analyzer that compares GitHub revisions, traces dependency graphs, identifies affected symbols and API endpoints, and recommends regression tests with explainable, evidence-backed risk scoring.
+[View source](https://github.com/darsh73an/devrank) · [Architecture](https://github.com/darsh73an/devrank/blob/main/docs/ARCHITECTURE.md) · [Scoring methodology](https://github.com/darsh73an/devrank/blob/main/docs/SCORING.md) · [Verification & benchmarks](https://github.com/darsh73an/devrank/blob/main/docs/R7-RELEASE.md)
 
-**Tech Stack:** Next.js, TypeScript Compiler API, Express.js, PostgreSQL, Redis, BullMQ, Clerk, React Flow
+### [ImpactLens](https://github.com/darsh73an/ImpactLens) · Code-change impact analyzer
 
-[Repository](https://github.com/darsh73an/ImpactLens)
+A static-analysis tool for tracing how changes between two public GitHub revisions propagate through code, API routes, and regression tests.
 
----
+- **Architecture:** TypeScript Compiler API workers, revision-scoped dependency graphs, bounded reverse BFS, and an interactive React Flow dashboard.
+- **Engineering:** Immutable Git commit pins, evidence-backed risk scoring, test recommendations, and reusable graph snapshots.
+- **Verification:** **611 tests passed**, including 66 service-backed tests. Retained-base snapshot reuse reduced median worker-to-commit time by **40.9%** in a controlled local benchmark.
 
-## 💻 Tech Stack
+`Next.js` `TypeScript` `Express` `React Flow` `PostgreSQL` `Redis` `BullMQ` `Vitest`
 
-- **Languages:** TypeScript, JavaScript, C++, SQL
-- **Frontend:** React.js, Next.js, Tailwind CSS, React Flow
-- **Backend:** Node.js, Express.js, REST APIs, GraphQL, BullMQ
-- **Databases & Caching:** PostgreSQL, MongoDB, Redis, Prisma, Mongoose
-- **Authentication:** Clerk, GitHub OAuth, JWT
-- **Tools & Platforms:** Git, GitHub Actions (CI/CD), Docker, Linux, Postman
-- **Testing:** Vitest, Unit Testing, Integration Testing
-- **CS Fundamentals:** DSA (C++), OOP, DBMS, Operating Systems, Computer Networks, LLD
+[View source](https://github.com/darsh73an/ImpactLens) · [Dashboard preview](https://github.com/darsh73an/ImpactLens/blob/main/docs/evidence/day47/desktop-graph-light.png) · [Verification & benchmarks](https://github.com/darsh73an/ImpactLens/blob/main/docs/day47-verification.md#current-benchmark)
 
----
+<details>
+<summary>Explore a sample ImpactLens report</summary>
 
-## 🔥 My Streak
+[![ImpactLens dependency graph and shortest-path inspector](https://github.com/darsh73an/ImpactLens/blob/main/docs/evidence/day47/desktop-graph-light.png?raw=true)](https://github.com/darsh73an/ImpactLens/blob/main/docs/evidence/day47/desktop-graph-light.png)
+
+</details>
+
+> Benchmark results are from reproducible, controlled local workloads, not production traffic. Current release limitations and verification details are documented in each repository.
+
+## Engineering toolkit
+
+| Area | Technologies |
+| --- | --- |
+| Languages | TypeScript, JavaScript, C++, SQL |
+| Backend | Node.js, Express, REST APIs, GraphQL, BullMQ |
+| Data & persistence | PostgreSQL, MongoDB, Redis, Prisma, Mongoose |
+| Frontend | Next.js, React, Tailwind CSS, React Flow |
+| Auth & quality | Clerk, GitHub OAuth, JWT, Vitest, unit and integration testing |
+| Developer tools | Git, GitHub Actions, Docker, Linux, Postman |
+
+## Computer science & problem solving
+
+- Data structures and algorithms in C++: [DSA repository](https://github.com/darsh73an/DSA) · [LeetCode](https://leetcode.com/u/Darshankok)
+- Object-oriented programming, low-level design, databases, operating systems, and computer networks.
+
+<details>
+<summary>GitHub activity</summary>
 
 <div align="center">
 
-  ![GitHub Streak](https://streak-stats.demolab.com?user=darsh73an&theme=radical&hide_border=true)
+![GitHub streak](https://streak-stats.demolab.com?user=darsh73an&hide_border=true)
+
+</div>
+
+</details>
+
+---
+
+<div align="center">
+
+**Let's build software that is reliable, maintainable, and useful.**
+
+[Résumé](https://drive.google.com/file/d/1ku8hko-INli2aSIQ2Ki9fJ-f1icMDzMB/view?usp=sharing) · [LinkedIn](https://www.linkedin.com/in/darsh73an) · [Email](mailto:darsh73an@gmail.com)
 
 </div>
