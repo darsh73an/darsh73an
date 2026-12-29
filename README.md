@@ -1,30 +1,12 @@
-<div align="center">
-
 # Darshan R
 
-**Backend & Full-Stack Engineering · C++ · B.E. Computer Science, 2027**
+I build full-stack web applications with a focus on backend systems, asynchronous processing, and reliability.
 
-Bengaluru, India &nbsp;·&nbsp; Sri Venkateshwara College of Engineering
+B.E. Computer Science · SVCE · Class of 2027 · Bengaluru, India
 
-</div>
+**Open to SDE internships and 2027 graduate roles in Bengaluru.**
 
-## Contact
-
-<div align="center">
-
-**Available for software engineering internships and 2027 graduate roles in Bengaluru.**
-
-For recruitment, technical discussions, or project opportunities, reach me directly at [darsh73an@gmail.com](mailto:darsh73an@gmail.com).
-
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:darsh73an@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/darsh73an)
-[![Resume](https://img.shields.io/badge/R%C3%A9sum%C3%A9-View_PDF-1F6FEB?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1ku8hko-INli2aSIQ2Ki9fJ-f1icMDzMB/view?usp=sharing)
-
-</div>
-
----
-
-I’m a final-year CSE student building full-stack applications with an emphasis on backend architecture, reliable asynchronous processing, data modeling, and automated verification. My two flagship projects explore developer assessment and code-change impact analysis.
+[Résumé](https://drive.google.com/file/d/1ku8hko-INli2aSIQ2Ki9fJ-f1icMDzMB/view?usp=sharing) · [LinkedIn](https://www.linkedin.com/in/darsh73an) · [Email](mailto:darsh73an@gmail.com)
 
 ## Featured engineering projects
 
