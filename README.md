@@ -70,23 +70,24 @@ A static-analysis tool for tracing how changes between two public GitHub revisio
 - Data structures and algorithms in C++: [DSA repository](https://github.com/darsh73an/DSA) · [LeetCode](https://leetcode.com/u/Darshankok)
 - Object-oriented programming, low-level design, databases, operating systems, and computer networks.
 
-<details>
-<summary>GitHub activity</summary>
+## GitHub activity
 
 <div align="center">
 
-![GitHub streak](https://streak-stats.demolab.com?user=darsh73an&hide_border=true)
+[![GitHub contribution streak](https://streak-stats.demolab.com?user=darsh73an&theme=github-dark-blue&hide_border=true)](https://github.com/darsh73an)
 
 </div>
 
-</details>
-
----
+## Contact
 
 <div align="center">
 
-**Let's build software that is reliable, maintainable, and useful.**
+**Available for software engineering internships and 2027 graduate roles in Bengaluru.**
 
-[Résumé](https://drive.google.com/file/d/1ku8hko-INli2aSIQ2Ki9fJ-f1icMDzMB/view?usp=sharing) · [LinkedIn](https://www.linkedin.com/in/darsh73an) · [Email](mailto:darsh73an@gmail.com)
+For recruitment, technical discussions, or project opportunities, reach me directly at [darsh73an@gmail.com](mailto:darsh73an@gmail.com).
+
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:darsh73an@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/darsh73an)
+[![Resume](https://img.shields.io/badge/R%C3%A9sum%C3%A9-View_PDF-1F6FEB?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1ku8hko-INli2aSIQ2Ki9fJ-f1icMDzMB/view?usp=sharing)
 
 </div>
