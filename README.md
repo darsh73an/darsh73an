@@ -27,65 +27,72 @@ Building scalable backend systems, developer tools and full-stack applications w
 
 ## 🚀 Featured Projects
 
-### 🧠 DevRank
+<table width="100%">
+  <tr>
+    <td width="65%"><h3>🧠 DevRank</h3></td>
+    <td align="right">
+      <a href="https://github.com/darsh73an/devrank">Repository</a> ·
+      <a href="https://github.com/darsh73an/devrank/blob/main/docs/DevRank-Architecture.png">Architecture</a>
+    </td>
+  </tr>
+</table>
 
-A role-based developer evaluation and interview-readiness platform that combines coding profiles, resume analysis, deterministic scoring and AI-assisted personalized guidance.
+A role-based developer evaluation and interview-readiness platform combining coding profiles, resume analysis, deterministic scoring and AI-assisted personalized guidance.
 
 - Aggregates developer profiles across multiple coding platforms.
-- Evaluates role-specific skills, identifies gaps and generates personalized recommendations.
+- Evaluates role-specific skills and identifies skill gaps.
 - Processes background jobs asynchronously using Redis and BullMQ.
 - Passed **882 automated tests**.
 
 **Tech Stack:** React.js, Next.js, TypeScript, Node.js, PostgreSQL, Redis, BullMQ, OpenAI API
 
-[Repository](https://github.com/darsh73an/devrank) • [Architecture](https://github.com/darsh73an/devrank/blob/main/docs/DevRank-Architecture.png)
-
-### 🔍 ImpactLens
+<table width="100%">
+  <tr>
+    <td width="65%"><h3>🔍 ImpactLens</h3></td>
+    <td align="right">
+      <a href="https://github.com/darsh73an/ImpactLens">Repository</a> ·
+      <a href="https://github.com/darsh73an/ImpactLens#3-architecture">Architecture</a>
+    </td>
+  </tr>
+</table>
 
 A static code change impact analyzer that compares GitHub revisions, traces dependencies, identifies affected API endpoints and recommends regression tests with explainable risk scoring.
 
-- Analyzes JavaScript and TypeScript code using the TypeScript Compiler API.
+- Analyzes JavaScript and TypeScript using the TypeScript Compiler API.
 - Traces direct and transitive dependencies using reverse BFS.
 - Reduced median worker execution time by **40.9%** through revision snapshot reuse in controlled benchmarks.
 - Passed **611 automated tests**, including 66 service-backed integration tests.
 
 **Tech Stack:** React.js, Next.js, TypeScript, Express.js, PostgreSQL, Redis, BullMQ, Prisma, Clerk, React Flow
 
-[Repository](https://github.com/darsh73an/ImpactLens) • [Architecture](https://github.com/darsh73an/ImpactLens#3-architecture)
-
 ---
 
 ## 💻 Technical Skills
 
 ### Languages
-
-[![Languages](https://skillicons.dev/icons?i=cpp,ts,js&theme=dark)](https://skillicons.dev)
+![Languages](https://skillicons.dev/icons?i=cpp,ts,js&theme=dark)
 
 C++ • TypeScript • JavaScript • SQL
 
 ### Frontend
+![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark)
 
-[![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark)](https://skillicons.dev)
-
-React.js • Next.js • Tailwind CSS • React Flow
+React.js • Next.js • Tailwind CSS • HTML • CSS • React Flow
 
 ### Backend
-
-[![Backend](https://skillicons.dev/icons?i=nodejs,express,graphql&theme=dark)](https://skillicons.dev)
+![Backend](https://skillicons.dev/icons?i=nodejs,express,graphql&theme=dark)
 
 Node.js • Express.js • REST APIs • GraphQL • BullMQ
 
 ### Databases & Caching
-
-[![Databases](https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma&theme=dark)](https://skillicons.dev)
+![Databases](https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma&theme=dark)
 
 PostgreSQL • MongoDB • Redis • Prisma • Mongoose
 
 ### Tools & Platforms
+![Tools](https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,postman,vscode&theme=dark)
 
-[![Tools](https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,postman,vscode&theme=dark)](https://skillicons.dev)
-
-Git • GitHub Actions • Docker • Linux • Postman • VS Code
+Git • GitHub Actions (CI/CD) • Docker • Linux • Postman • VS Code
 
 ### Authentication & Testing
 
@@ -107,7 +114,5 @@ Clerk • GitHub OAuth • JWT • Vitest • Unit Testing • Integration Testi
 ## 🔥 GitHub Streak
 
 <div align="center">
-
   <img src="https://streak-stats.demolab.com?user=darsh73an&theme=tokyonight&hide_border=true&background=09090B&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub Streak"/>
-
 </div>
