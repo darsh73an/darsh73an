@@ -27,34 +27,18 @@ Building scalable backend systems, developer tools and full-stack applications w
 
 ## 🚀 Featured Projects
 
-<table width="100%">
-  <tr>
-    <td width="65%"><h3>🧠 DevRank</h3></td>
-    <td align="right">
-      <a href="https://github.com/darsh73an/devrank">Repository</a> ·
-      <a href="https://github.com/darsh73an/devrank/blob/main/docs/DevRank-Architecture.png">Architecture</a>
-    </td>
-  </tr>
-</table>
+### 🧠 DevRank · [Repository](https://github.com/darsh73an/devrank) · [Architecture](https://github.com/darsh73an/devrank/blob/main/docs/DevRank-Architecture.png)
 
 A role-based developer evaluation and interview-readiness platform combining coding profiles, resume analysis, deterministic scoring and AI-assisted personalized guidance.
 
 - Aggregates developer profiles across multiple coding platforms.
-- Evaluates role-specific skills and identifies skill gaps.
+- Evaluates role-specific skills, identifies gaps and generates personalized recommendations.
 - Processes background jobs asynchronously using Redis and BullMQ.
 - Passed **882 automated tests**.
 
 **Tech Stack:** React.js, Next.js, TypeScript, Node.js, PostgreSQL, Redis, BullMQ, OpenAI API
 
-<table width="100%">
-  <tr>
-    <td width="65%"><h3>🔍 ImpactLens</h3></td>
-    <td align="right">
-      <a href="https://github.com/darsh73an/ImpactLens">Repository</a> ·
-      <a href="https://github.com/darsh73an/ImpactLens#3-architecture">Architecture</a>
-    </td>
-  </tr>
-</table>
+### 🔍 ImpactLens · [Repository](https://github.com/darsh73an/ImpactLens) · [Architecture](https://github.com/darsh73an/ImpactLens#3-architecture)
 
 A static code change impact analyzer that compares GitHub revisions, traces dependencies, identifies affected API endpoints and recommends regression tests with explainable risk scoring.
 
@@ -70,26 +54,31 @@ A static code change impact analyzer that compares GitHub revisions, traces depe
 ## 💻 Technical Skills
 
 ### Languages
+
 ![Languages](https://skillicons.dev/icons?i=cpp,ts,js&theme=dark)
 
 C++ • TypeScript • JavaScript • SQL
 
 ### Frontend
+
 ![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark)
 
 React.js • Next.js • Tailwind CSS • HTML • CSS • React Flow
 
 ### Backend
+
 ![Backend](https://skillicons.dev/icons?i=nodejs,express,graphql&theme=dark)
 
 Node.js • Express.js • REST APIs • GraphQL • BullMQ
 
 ### Databases & Caching
+
 ![Databases](https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma&theme=dark)
 
 PostgreSQL • MongoDB • Redis • Prisma • Mongoose
 
 ### Tools & Platforms
+
 ![Tools](https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,postman,vscode&theme=dark)
 
 Git • GitHub Actions (CI/CD) • Docker • Linux • Postman • VS Code
