@@ -2,7 +2,7 @@
 
 ### CSE Student @ SVCE, Bengaluru | Open to SDE Opportunities
 
-Building scalable backend systems, developer tools and full-stack applications while strengthening my problem-solving skills in DSA (C++) and Low-Level Design.
+Building scalable backend systems, developer tools and full-stack applications while strengthening my problem-solving skills in DSA (C++) 
 
 <a href="https://www.linkedin.com/in/darsh73an">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
