@@ -86,10 +86,6 @@ PostgreSQL • MongoDB • Redis • Prisma • Mongoose
 
 Git • GitHub Actions (CI/CD) • Docker • Linux • Postman • VS Code
 
-### Authentication & Testing
-
-Clerk • GitHub OAuth • JWT • Vitest • Unit Testing • Integration Testing
-
 ---
 
 ## 📚 Computer Science Fundamentals
